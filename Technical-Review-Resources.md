@@ -1,4 +1,4 @@
-### Links:
+### Useful Links:
 
 [Development Procedure for JDAT Notebooks](https://github.com/spacetelescope/dat_pyinthesky/blob/master/jdat_notebooks/README.md)
 
